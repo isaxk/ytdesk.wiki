@@ -29,4 +29,6 @@ YT Desk allows you to easily apply custom css to your YT Music and Youtube.
 
 `https://youtubemusic.catppuccin.com/src/mocha.css`
 
+_Add your own or someone else's theme here!_
+
 
