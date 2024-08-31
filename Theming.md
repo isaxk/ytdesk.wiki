@@ -1,6 +1,3 @@
-# YT Desk Themes list
-A list of themes for use with YT Desk
-
 ## Guide
 
 1. Enable theming for either YT Music or Youtube.
