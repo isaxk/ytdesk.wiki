@@ -1,7 +1,6 @@
 YT Desk allows you to easily apply custom css to your YT Music and Youtube.
 
-### Note
-Not many compatible themes are available for the main Youtube Site because most use the stylus UserCss format which YT Desk doesn't support as of yet.
+**Note**: Not many compatible themes are available for the main Youtube Site because most use the stylus UserCss format which YT Desk doesn't support as of yet.
 
 ## Guide
 
